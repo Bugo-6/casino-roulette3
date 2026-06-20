@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>רולטה - קזינו אינסופי</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <h1>♠ רולטת קזינו ♥</h1>
+    <div class="balance-box">
+      <span class="label">יתרה</span>
+      <span id="balance" class="balance">1000</span>
+    </div>
+  </header>
+
+  <main class="game">
+    <section class="wheel-section">
+      <div class="wheel-wrap">
+        <div class="wheel-pointer"></div>
+        <div id="wheel" class="wheel"></div>
+      </div>
+      <div class="result-area">
+        <div id="resultNumber" class="result-number">-</div>
+        <button id="spinBtn" class="spin-btn">סובב</button>
+        <button id="clearBtn" class="clear-btn">נקה הימורים</button>
+      </div>
+      <div class="history">
+        <span class="label">היסטוריה:</span>
+        <div id="history" class="history-list"></div>
+      </div>
+    </section>
+
+    <section class="table-section">
+      <div class="chips-bar">
+        <span class="label">בחר שבב:</span>
+        <div id="chips" class="chips"></div>
+        <span id="totalBet" class="total-bet">סך הימור: 0</span>
+      </div>
+
+      <div class="board">
+        <div class="numbers-grid" id="numbersGrid"></div>
+        <div class="outside-bets" id="outsideBets"></div>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
